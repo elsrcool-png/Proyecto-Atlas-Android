@@ -7,7 +7,7 @@
 **Commit:** `83d9373fe31ee35917c448594e2dc8cbc80226a4`
 **Branch:** `main`
 **Created:** `2026-09-05T07:46:07Z`
-**Observed:** `2026-12-03T12:56:44.860903+00:00`
+**Observed:** `2026-12-04T08:15:46.884834+00:00`
 **Run:** https://github.com/elsrcool-png/Proyecto-Atlas-Android/actions/runs/33953454707
 
 ## Failed steps
@@ -25,8 +25,6 @@
 
 | Name | Size | Expired |
 |---|---:|---|
-| `atlas-qa-4.4.1-2.62.8-signed` | 59,702,683 bytes | False |
-| `atlas-qa-4.4.1-2.62.8-unsigned` | 59,622,247 bytes | False |
 
 ## Automation
 

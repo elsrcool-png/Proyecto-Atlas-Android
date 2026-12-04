@@ -1,6 +1,6 @@
 {
   "observer_version": "2.0",
-  "observed_at": "2026-12-03T12:56:44.860903+00:00",
+  "observed_at": "2026-12-04T08:15:46.884834+00:00",
   "repository": "elsrcool-png/Proyecto-Atlas-Android",
   "workflow": "Atlas QA 4.4.1 + Atlas 2.62.8 | Atlas_4.4.1_2.62.8_SIGN_FINAL_20260905_034604",
   "run_id": 33953454707,
@@ -312,22 +312,7 @@
       ]
     }
   ],
-  "artifacts": [
-    {
-      "id": 9965636887,
-      "name": "atlas-qa-4.4.1-2.62.8-signed",
-      "size_in_bytes": 59702683,
-      "expired": false,
-      "created_at": "2026-09-05T07:50:33Z"
-    },
-    {
-      "id": 9965627088,
-      "name": "atlas-qa-4.4.1-2.62.8-unsigned",
-      "size_in_bytes": 59622247,
-      "expired": false,
-      "created_at": "2026-09-05T07:49:51Z"
-    }
-  ],
+  "artifacts": [],
   "automation": {
     "automatic_discovery": true,
     "workflow_run_trigger": true,
